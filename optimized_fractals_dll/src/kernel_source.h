@@ -1,21 +1,15 @@
 #pragma once
 
 // include each file in kernels/
-#include "kernels/slow_fractal.h"
 #include "kernels/standard_fractal.h"
-#include "kernels/boolean_fractal.h"
 #include "kernels/standard_julia.h"
 #include "kernels/simple_fractal.h"
-#include "kernels/simple_boolean_fractal.h"
 
 // Add each .h file in kernels/
 static const char* all_kernel_sources[] = {
     standard_fractal_source,
-    slow_fractal_source,
-    boolean_fractal_source,
     standard_julia_source,
-    simple_fractal_source,
-    simple_boolean_fractal_source
+    simple_fractal_source
 };
 
 static const size_t num_kernel_sources =

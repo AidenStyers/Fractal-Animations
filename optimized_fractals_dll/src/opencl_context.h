@@ -9,11 +9,8 @@ struct OpenCLContext {
 
     // Each kernel should get its own line here
     cl_kernel standard_fractal_kernel;
-    cl_kernel slow_fractal_kernel;
-    cl_kernel boolean_fractal_kernel;
     cl_kernel standard_julia_kernel;
     cl_kernel simple_fractal_kernel;
-    cl_kernel simple_boolean_fractal_kernel;
 
     cl_device_id device;
 };

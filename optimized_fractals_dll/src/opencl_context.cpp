@@ -52,20 +52,11 @@ OpenCLContext init_opencl(const char** kernel_sources, size_t num_kernel_sources
     // Add a line here for each kernel
     ctx.standard_fractal_kernel = clCreateKernel(ctx.program, "standard_fractal", &err);
     CL_CHECK(err);
-    
-    ctx.slow_fractal_kernel = clCreateKernel(ctx.program, "slow_fractal", &err);
-    CL_CHECK(err);
-
-    ctx.boolean_fractal_kernel = clCreateKernel(ctx.program, "boolean_fractal", &err);
-    CL_CHECK(err);
 
     ctx.standard_julia_kernel = clCreateKernel(ctx.program, "standard_julia", &err);
     CL_CHECK(err);
 
     ctx.simple_fractal_kernel = clCreateKernel(ctx.program, "simple_fractal", &err);
-    CL_CHECK(err);
-
-    ctx.simple_boolean_fractal_kernel = clCreateKernel(ctx.program, "simple_boolean_fractal", &err);
     CL_CHECK(err);
 
     return ctx;
@@ -77,20 +68,11 @@ void cleanup_opencl(OpenCLContext& ctx) {
     if (ctx.standard_fractal_kernel)
         clReleaseKernel(ctx.standard_fractal_kernel);
 
-    if (ctx.slow_fractal_kernel)
-        clReleaseKernel(ctx.slow_fractal_kernel);
-
-    if (ctx.boolean_fractal_kernel)
-        clReleaseKernel(ctx.boolean_fractal_kernel);
-
     if (ctx.standard_julia_kernel)
         clReleaseKernel(ctx.standard_julia_kernel);
 
     if (ctx.simple_fractal_kernel)
         clReleaseKernel(ctx.simple_fractal_kernel);
-
-    if (ctx.simple_boolean_fractal_kernel)
-        clReleaseKernel(ctx.simple_boolean_fractal_kernel);
 
     if (ctx.program)
         clReleaseProgram(ctx.program);
