@@ -1,0 +1,3 @@
+C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/optimized_fractals.dir
+C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/ZERO_CHECK.dir

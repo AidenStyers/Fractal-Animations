@@ -1,0 +1,2236 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 18.0.5+e22287bf1 for .NET Framework
+      Build started 1/19/2026 12:43:58 AM.
+      
+      Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Done Building Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.75
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/4.2.1/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files/PowerShell/7/lld-link.com"
+      - "C:/Program Files/PowerShell/7/lld-link.exe"
+      - "C:/Program Files/PowerShell/7/lld-link"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lld-link.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lld-link.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lld-link"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lld-link.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lld-link.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lld-link"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/msys64/ucrt64/bin/lld-link.com"
+      - "C:/msys64/ucrt64/bin/lld-link.exe"
+      - "C:/msys64/ucrt64/bin/lld-link"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt"
+      - "C:/Program Files/PowerShell/7/mt.com"
+      - "C:/Program Files/PowerShell/7/mt.exe"
+      - "C:/Program Files/PowerShell/7/mt"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt.com"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt.exe"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt.com"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt.exe"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/mt.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/mt.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/mt"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/mt.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/mt.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/mt"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/mt.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/mt.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/mt"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/mt.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/mt.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/mt"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/msys64/ucrt64/bin/mt.com"
+      - "C:/msys64/ucrt64/bin/mt.exe"
+      - "C:/msys64/ucrt64/bin/mt"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/mt.com"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/mt.exe"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 18.0.5+e22287bf1 for .NET Framework
+      Build started 1/19/2026 12:43:59 AM.
+      
+      Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.51
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/4.2.1/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files/PowerShell/7/lld-link.com"
+      - "C:/Program Files/PowerShell/7/lld-link.exe"
+      - "C:/Program Files/PowerShell/7/lld-link"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lld-link.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lld-link.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lld-link"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lld-link.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lld-link.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lld-link"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/msys64/ucrt64/bin/lld-link.com"
+      - "C:/msys64/ucrt64/bin/lld-link.exe"
+      - "C:/msys64/ucrt64/bin/lld-link"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:580 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:553 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/sbin/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/"
+    searched_directories:
+      - "C:/Program Files/PowerShell/7/rc.com"
+      - "C:/Program Files/PowerShell/7/rc.exe"
+      - "C:/Program Files/PowerShell/7/rc"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc.com"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc.exe"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc.com"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc.exe"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/rc.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/rc.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/rc"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/rc.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/rc.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/rc"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/rc.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/rc.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/rc"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/rc.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/rc.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/rc"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/rc.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/rc.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/rc"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/msys64/ucrt64/bin/rc.com"
+      - "C:/msys64/ucrt64/bin/rc.exe"
+      - "C:/msys64/ucrt64/bin/rc"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/rc.com"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/rc.exe"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/rc.com"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/rc.exe"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/rc"
+      - "C:/Program Files (x86)/optimized_fractals_dll/sbin/rc.com"
+      - "C:/Program Files (x86)/optimized_fractals_dll/sbin/rc.exe"
+      - "C:/Program Files (x86)/optimized_fractals_dll/sbin/rc"
+      - "C:/Program Files (x86)/optimized_fractals_dll/rc.com"
+      - "C:/Program Files (x86)/optimized_fractals_dll/rc.exe"
+      - "C:/Program Files (x86)/optimized_fractals_dll/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/optimized_fractals_dll"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/optimized_fractals_dll"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-as6ue2"
+      binary: "C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-as6ue2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-as6ue2'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_35180.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.0.5+e22287bf1 for .NET Framework
+        Build started 1/19/2026 12:44:00 AM.
+        
+        Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-as6ue2\\cmTC_35180.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-as6ue2\\Debug\\".
+          Creating directory "cmTC_35180.dir\\Debug\\cmTC_35180.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_35180.dir\\Debug\\cmTC_35180.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_35180.dir\\Debug\\cmTC_35180.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_35180.dir\\Debug\\\\" /Fd"cmTC_35180.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35721 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_35180.dir\\Debug\\\\" /Fd"cmTC_35180.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-as6ue2\\Debug\\cmTC_35180.exe" /INCREMENTAL /ILK:"cmTC_35180.dir\\Debug\\cmTC_35180.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-as6ue2/Debug/cmTC_35180.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-as6ue2/Debug/cmTC_35180.lib" /MACHINE:X64  /machine:x64 cmTC_35180.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_35180.vcxproj -> C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-as6ue2\\Debug\\cmTC_35180.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_35180.dir\\Debug\\cmTC_35180.tlog\\unsuccessfulbuild".
+          Touching "cmTC_35180.dir\\Debug\\cmTC_35180.tlog\\cmTC_35180.lastbuildstate".
+        Done Building Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-as6ue2\\cmTC_35180.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.49
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.50.35721.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-i5jffp"
+      binary: "C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-i5jffp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-i5jffp'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d5bb9.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.0.5+e22287bf1 for .NET Framework
+        Build started 1/19/2026 12:44:01 AM.
+        
+        Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i5jffp\\cmTC_d5bb9.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i5jffp\\Debug\\".
+          Creating directory "cmTC_d5bb9.dir\\Debug\\cmTC_d5bb9.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_d5bb9.dir\\Debug\\cmTC_d5bb9.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_d5bb9.dir\\Debug\\cmTC_d5bb9.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_d5bb9.dir\\Debug\\\\" /Fd"cmTC_d5bb9.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35721 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_d5bb9.dir\\Debug\\\\" /Fd"cmTC_d5bb9.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i5jffp\\Debug\\cmTC_d5bb9.exe" /INCREMENTAL /ILK:"cmTC_d5bb9.dir\\Debug\\cmTC_d5bb9.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-i5jffp/Debug/cmTC_d5bb9.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-i5jffp/Debug/cmTC_d5bb9.lib" /MACHINE:X64  /machine:x64 cmTC_d5bb9.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_d5bb9.vcxproj -> C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i5jffp\\Debug\\cmTC_d5bb9.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_d5bb9.dir\\Debug\\cmTC_d5bb9.tlog\\unsuccessfulbuild".
+          Touching "cmTC_d5bb9.dir\\Debug\\cmTC_d5bb9.tlog\\cmTC_d5bb9.lastbuildstate".
+        Done Building Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i5jffp\\cmTC_d5bb9.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.48
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.50.35721.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindOpenCL.cmake:148 (find_path)"
+      - "CMakeLists.txt:6 (find_package)"
+    mode: "path"
+    variable: "OpenCL_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CL/cl.h"
+      - "OpenCL/cl.h"
+    candidate_directories:
+      - "C:/Program Files/PowerShell/7/include/"
+      - "C:/Program Files/PowerShell/7/OpenCL/common/inc/"
+      - "C:/Program Files/PowerShell/7/AMD APP/include/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/include/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/OpenCL/common/inc/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/AMD APP/include/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/include/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/OpenCL/common/inc/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/AMD APP/include/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/include/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/OpenCL/common/inc/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/AMD APP/include/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/include/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/OpenCL/common/inc/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/AMD APP/include/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/include/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/OpenCL/common/inc/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/AMD APP/include/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/include/"
+      - "C:/Windows/System32/OpenCL/common/inc/"
+      - "C:/Windows/System32/AMD APP/include/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/include/"
+      - "C:/Windows/OpenCL/common/inc/"
+      - "C:/Windows/AMD APP/include/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/include/"
+      - "C:/Windows/System32/wbem/OpenCL/common/inc/"
+      - "C:/Windows/System32/wbem/AMD APP/include/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/include/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/OpenCL/common/inc/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/AMD APP/include/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/include/"
+      - "C:/Windows/System32/OpenSSH/OpenCL/common/inc/"
+      - "C:/Windows/System32/OpenSSH/AMD APP/include/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/include/"
+      - "C:/Program Files/Git/cmd/OpenCL/common/inc/"
+      - "C:/Program Files/Git/cmd/AMD APP/include/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/include/"
+      - "C:/Program Files/CMake/bin/OpenCL/common/inc/"
+      - "C:/Program Files/CMake/bin/AMD APP/include/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/include/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/OpenCL/common/inc/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/AMD APP/include/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/include/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/OpenCL/common/inc/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/AMD APP/include/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/include/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/OpenCL/common/inc/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/AMD APP/include/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/include/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/OpenCL/common/inc/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/AMD APP/include/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/include/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/OpenCL/common/inc/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/AMD APP/include/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/include/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/OpenCL/common/inc/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/AMD APP/include/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/include/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/OpenCL/common/inc/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/AMD APP/include/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/include/"
+      - "C:/msys64/ucrt64/bin/OpenCL/common/inc/"
+      - "C:/msys64/ucrt64/bin/AMD APP/include/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/include/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/OpenCL/common/inc/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/AMD APP/include/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/include/include/"
+      - "C:/Program Files/include/OpenCL/common/inc/"
+      - "C:/Program Files/include/AMD APP/include/"
+      - "C:/Program Files/include/"
+      - "C:/Program Files/include/"
+      - "C:/Program Files/OpenCL/common/inc/"
+      - "C:/Program Files/AMD APP/include/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/include/include/"
+      - "C:/Program Files (x86)/include/OpenCL/common/inc/"
+      - "C:/Program Files (x86)/include/AMD APP/include/"
+      - "C:/Program Files (x86)/include/"
+      - "C:/Program Files (x86)/include/"
+      - "C:/Program Files (x86)/OpenCL/common/inc/"
+      - "C:/Program Files (x86)/AMD APP/include/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/include/include/"
+      - "C:/Program Files/CMake/include/OpenCL/common/inc/"
+      - "C:/Program Files/CMake/include/AMD APP/include/"
+      - "C:/Program Files/CMake/include/"
+      - "C:/Program Files/CMake/include/"
+      - "C:/Program Files/CMake/OpenCL/common/inc/"
+      - "C:/Program Files/CMake/AMD APP/include/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/include/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/OpenCL/common/inc/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/AMD APP/include/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/OpenCL/common/inc/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/AMD APP/include/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/"
+      - "C:/Program Files (x86)/include/"
+      - "C:/Program Files (x86)/OpenCL/common/inc/"
+      - "C:/Program Files (x86)/AMD APP/include/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/include/"
+      - "C:/Program Files/OpenCL/common/inc/"
+      - "C:/Program Files/AMD APP/include/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/OpenCLHeaders/include/"
+      - "C:/Program Files (x86)/OpenCLHeaders/OpenCL/common/inc/"
+      - "C:/Program Files (x86)/OpenCLHeaders/AMD APP/include/"
+      - "C:/Program Files (x86)/OpenCLHeaders/"
+      - "C:/Program Files/OpenCLHeaders/include/"
+      - "C:/Program Files/OpenCLHeaders/OpenCL/common/inc/"
+      - "C:/Program Files/OpenCLHeaders/AMD APP/include/"
+      - "C:/Program Files/OpenCLHeaders/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/include/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/OpenCL/common/inc/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/AMD APP/include/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/"
+      - "/usr/local/cuda/include/"
+      - "/usr/local/cuda/OpenCL/common/inc/"
+      - "/usr/local/cuda/AMD APP/include/"
+      - "/usr/local/cuda/"
+      - "/opt/cuda/include/"
+      - "/opt/cuda/OpenCL/common/inc/"
+      - "/opt/cuda/AMD APP/include/"
+      - "/opt/cuda/"
+    searched_directories:
+      - "C:/Program Files/PowerShell/7/include/CL/cl.h"
+      - "C:/Program Files/PowerShell/7/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/PowerShell/7/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/PowerShell/7/CL/cl.h"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/OpenCL/common/inc/CL/cl.h"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/AMD APP/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/CL/cl.h"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/OpenCL/common/inc/CL/cl.h"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/AMD APP/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/CL/cl.h"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/include/CL/cl.h"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/CL/cl.h"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/include/CL/cl.h"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/CL/cl.h"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/include/CL/cl.h"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/AMD APP/include/CL/cl.h"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/CL/cl.h"
+      - "C:/Windows/System32/include/CL/cl.h"
+      - "C:/Windows/System32/OpenCL/common/inc/CL/cl.h"
+      - "C:/Windows/System32/AMD APP/include/CL/cl.h"
+      - "C:/Windows/System32/CL/cl.h"
+      - "C:/Windows/include/CL/cl.h"
+      - "C:/Windows/OpenCL/common/inc/CL/cl.h"
+      - "C:/Windows/AMD APP/include/CL/cl.h"
+      - "C:/Windows/CL/cl.h"
+      - "C:/Windows/System32/wbem/include/CL/cl.h"
+      - "C:/Windows/System32/wbem/OpenCL/common/inc/CL/cl.h"
+      - "C:/Windows/System32/wbem/AMD APP/include/CL/cl.h"
+      - "C:/Windows/System32/wbem/CL/cl.h"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/include/CL/cl.h"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/OpenCL/common/inc/CL/cl.h"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/AMD APP/include/CL/cl.h"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/CL/cl.h"
+      - "C:/Windows/System32/OpenSSH/include/CL/cl.h"
+      - "C:/Windows/System32/OpenSSH/OpenCL/common/inc/CL/cl.h"
+      - "C:/Windows/System32/OpenSSH/AMD APP/include/CL/cl.h"
+      - "C:/Windows/System32/OpenSSH/CL/cl.h"
+      - "C:/Program Files/Git/cmd/include/CL/cl.h"
+      - "C:/Program Files/Git/cmd/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/Git/cmd/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/Git/cmd/CL/cl.h"
+      - "C:/Program Files/CMake/bin/include/CL/cl.h"
+      - "C:/Program Files/CMake/bin/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/CMake/bin/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/CMake/bin/CL/cl.h"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/include/CL/cl.h"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/AMD APP/include/CL/cl.h"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/CL/cl.h"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/include/CL/cl.h"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/CL/cl.h"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/include/CL/cl.h"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/AMD APP/include/CL/cl.h"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/OpenCL/common/inc/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/AMD APP/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/OpenCL/common/inc/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/AMD APP/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/OpenCL/common/inc/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/AMD APP/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/OpenCL/common/inc/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/AMD APP/include/CL/cl.h"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/CL/cl.h"
+      - "C:/msys64/ucrt64/bin/include/CL/cl.h"
+      - "C:/msys64/ucrt64/bin/OpenCL/common/inc/CL/cl.h"
+      - "C:/msys64/ucrt64/bin/AMD APP/include/CL/cl.h"
+      - "C:/msys64/ucrt64/bin/CL/cl.h"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/include/CL/cl.h"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/OpenCL/common/inc/CL/cl.h"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/AMD APP/include/CL/cl.h"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/CL/cl.h"
+      - "C:/Program Files/include/include/CL/cl.h"
+      - "C:/Program Files/include/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/include/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/include/CL/cl.h"
+      - "C:/Program Files/include/CL/cl.h"
+      - "C:/Program Files/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/CL/cl.h"
+      - "C:/Program Files (x86)/include/include/CL/cl.h"
+      - "C:/Program Files (x86)/include/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files (x86)/include/AMD APP/include/CL/cl.h"
+      - "C:/Program Files (x86)/include/CL/cl.h"
+      - "C:/Program Files (x86)/include/CL/cl.h"
+      - "C:/Program Files (x86)/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files (x86)/AMD APP/include/CL/cl.h"
+      - "C:/Program Files (x86)/CL/cl.h"
+      - "C:/Program Files/CMake/include/include/CL/cl.h"
+      - "C:/Program Files/CMake/include/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/CMake/include/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/CMake/include/CL/cl.h"
+      - "C:/Program Files/CMake/include/CL/cl.h"
+      - "C:/Program Files/CMake/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/CMake/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/CMake/CL/cl.h"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/include/CL/cl.h"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/AMD APP/include/CL/cl.h"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/CL/cl.h"
+      - "C:/Program Files (x86)/optimized_fractals_dll/include/CL/cl.h"
+      - "C:/Program Files (x86)/optimized_fractals_dll/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files (x86)/optimized_fractals_dll/AMD APP/include/CL/cl.h"
+      - "C:/Program Files (x86)/optimized_fractals_dll/CL/cl.h"
+      - "C:/Program Files (x86)/include/CL/cl.h"
+      - "C:/Program Files (x86)/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files (x86)/AMD APP/include/CL/cl.h"
+      - "C:/Program Files (x86)/CL/cl.h"
+      - "C:/Program Files/include/CL/cl.h"
+      - "C:/Program Files/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/CL/cl.h"
+      - "C:/Program Files (x86)/OpenCLHeaders/include/CL/cl.h"
+      - "C:/Program Files (x86)/OpenCLHeaders/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files (x86)/OpenCLHeaders/AMD APP/include/CL/cl.h"
+      - "C:/Program Files (x86)/OpenCLHeaders/CL/cl.h"
+      - "C:/Program Files/OpenCLHeaders/include/CL/cl.h"
+      - "C:/Program Files/OpenCLHeaders/OpenCL/common/inc/CL/cl.h"
+      - "C:/Program Files/OpenCLHeaders/AMD APP/include/CL/cl.h"
+      - "C:/Program Files/OpenCLHeaders/CL/cl.h"
+    found: "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/include/"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/optimized_fractals_dll"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/optimized_fractals_dll"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckIncludeFiles.cmake:201 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindOpenCL.cmake:110 (check_include_files)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindOpenCL.cmake:169 (_FIND_OPENCL_VERSION)"
+      - "CMakeLists.txt:6 (find_package)"
+    checks:
+      - "Looking for include file OpenCL/cl.h"
+    directories:
+      source: "C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-x7c47q"
+      binary: "C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-x7c47q"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "OpenCL_HAVE_OPENCL_CL_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-x7c47q'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_1705a.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.0.5+e22287bf1 for .NET Framework
+        Build started 1/19/2026 12:44:02 AM.
+        
+        Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\cmTC_1705a.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\Debug\\".
+          Creating directory "cmTC_1705a.dir\\Debug\\cmTC_1705a.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_1705a.dir\\Debug\\cmTC_1705a.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_1705a.dir\\Debug\\cmTC_1705a.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\include" /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_1705a.dir\\Debug\\\\" /Fd"cmTC_1705a.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\OpenCL_HAVE_OPENCL_CL_H.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35721 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\include" /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_1705a.dir\\Debug\\\\" /Fd"cmTC_1705a.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\OpenCL_HAVE_OPENCL_CL_H.c"
+          OpenCL_HAVE_OPENCL_CL_H.c
+        C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\OpenCL_HAVE_OPENCL_CL_H.c(2,10): error C1083: Cannot open include file: 'OpenCL/cl.h': No such file or directory [C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\cmTC_1705a.vcxproj]
+        Done Building Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\cmTC_1705a.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\cmTC_1705a.vcxproj" (default target) (1) ->
+        (ClCompile target) -> 
+          C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\OpenCL_HAVE_OPENCL_CL_H.c(2,10): error C1083: Cannot open include file: 'OpenCL/cl.h': No such file or directory [C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-x7c47q\\cmTC_1705a.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.31
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindOpenCL.cmake:119 (check_symbol_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindOpenCL.cmake:169 (_FIND_OPENCL_VERSION)"
+      - "CMakeLists.txt:6 (find_package)"
+    checks:
+      - "Looking for CL_VERSION_3_0"
+    directories:
+      source: "C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-ke0pu9"
+      binary: "C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-ke0pu9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "OPENCL_VERSION_3_0"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-ke0pu9'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a61c2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.0.5+e22287bf1 for .NET Framework
+        Build started 1/19/2026 12:44:02 AM.
+        
+        Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ke0pu9\\cmTC_a61c2.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ke0pu9\\Debug\\".
+          Creating directory "cmTC_a61c2.dir\\Debug\\cmTC_a61c2.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_a61c2.dir\\Debug\\cmTC_a61c2.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_a61c2.dir\\Debug\\cmTC_a61c2.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\include" /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_a61c2.dir\\Debug\\\\" /Fd"cmTC_a61c2.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ke0pu9\\CheckSymbolExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35721 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\include" /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_a61c2.dir\\Debug\\\\" /Fd"cmTC_a61c2.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ke0pu9\\CheckSymbolExists.c"
+          CheckSymbolExists.c
+          cl_version.h: CL_TARGET_OPENCL_VERSION is not defined. Defaulting to 300 (OpenCL 3.0)
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ke0pu9\\Debug\\cmTC_a61c2.exe" /INCREMENTAL /ILK:"cmTC_a61c2.dir\\Debug\\cmTC_a61c2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-ke0pu9/Debug/cmTC_a61c2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/aiden/Fractals/optimized_fractals_dll/build/CMakeFiles/CMakeScratch/TryCompile-ke0pu9/Debug/cmTC_a61c2.lib" /MACHINE:X64  /machine:x64 cmTC_a61c2.dir\\Debug\\CheckSymbolExists.obj
+          cmTC_a61c2.vcxproj -> C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ke0pu9\\Debug\\cmTC_a61c2.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_a61c2.dir\\Debug\\cmTC_a61c2.tlog\\unsuccessfulbuild".
+          Touching "cmTC_a61c2.dir\\Debug\\cmTC_a61c2.tlog\\cmTC_a61c2.lastbuildstate".
+        Done Building Project "C:\\Users\\aiden\\Fractals\\optimized_fractals_dll\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ke0pu9\\cmTC_a61c2.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.48
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindOpenCL.cmake:192 (find_library)"
+      - "CMakeLists.txt:6 (find_package)"
+    mode: "library"
+    variable: "OpenCL_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "OpenCL"
+    candidate_directories:
+      - "C:/Program Files/PowerShell/7/AMD APP/lib/x86_64/"
+      - "C:/Program Files/PowerShell/7/lib/x86_64/"
+      - "C:/Program Files/PowerShell/7/lib/x64/"
+      - "C:/Program Files/PowerShell/7/lib/"
+      - "C:/Program Files/PowerShell/7/OpenCL/common/lib/x64/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/x64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/x64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/AMD APP/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lib/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/OpenCL/common/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/AMD APP/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lib/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/OpenCL/common/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lib/x86_64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lib/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lib/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/AMD APP/lib/x86_64/"
+      - "C:/Windows/System32/lib/x86_64/"
+      - "C:/Windows/System32/lib/x64/"
+      - "C:/Windows/System32/lib/"
+      - "C:/Windows/System32/OpenCL/common/lib/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/AMD APP/lib/x86_64/"
+      - "C:/Windows/lib/x86_64/"
+      - "C:/Windows/lib/x64/"
+      - "C:/Windows/lib/"
+      - "C:/Windows/OpenCL/common/lib/x64/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/AMD APP/lib/x86_64/"
+      - "C:/Windows/System32/wbem/lib/x86_64/"
+      - "C:/Windows/System32/wbem/lib/x64/"
+      - "C:/Windows/System32/wbem/lib/"
+      - "C:/Windows/System32/wbem/OpenCL/common/lib/x64/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/AMD APP/lib/x86_64/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lib/x86_64/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lib/x64/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lib/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/OpenCL/common/lib/x64/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/AMD APP/lib/x86_64/"
+      - "C:/Windows/System32/OpenSSH/lib/x86_64/"
+      - "C:/Windows/System32/OpenSSH/lib/x64/"
+      - "C:/Windows/System32/OpenSSH/lib/"
+      - "C:/Windows/System32/OpenSSH/OpenCL/common/lib/x64/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/AMD APP/lib/x86_64/"
+      - "C:/Program Files/Git/cmd/lib/x86_64/"
+      - "C:/Program Files/Git/cmd/lib/x64/"
+      - "C:/Program Files/Git/cmd/lib/"
+      - "C:/Program Files/Git/cmd/OpenCL/common/lib/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/AMD APP/lib/x86_64/"
+      - "C:/Program Files/CMake/bin/lib/x86_64/"
+      - "C:/Program Files/CMake/bin/lib/x64/"
+      - "C:/Program Files/CMake/bin/lib/"
+      - "C:/Program Files/CMake/bin/OpenCL/common/lib/x64/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lib/x86_64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lib/x64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lib/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/AMD APP/lib/x86_64/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lib/x86_64/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lib/x64/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lib/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/OpenCL/common/lib/x64/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lib/x86_64/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lib/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lib/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lib/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lib/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lib/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lib/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/AMD APP/lib/x86_64/"
+      - "C:/msys64/ucrt64/bin/lib/x86_64/"
+      - "C:/msys64/ucrt64/bin/lib/x64/"
+      - "C:/msys64/ucrt64/bin/lib/"
+      - "C:/msys64/ucrt64/bin/OpenCL/common/lib/x64/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lib/x86_64/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lib/x64/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lib/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/lib/AMD APP/lib/x86_64/"
+      - "C:/Program Files/lib/lib/x86_64/"
+      - "C:/Program Files/lib/lib/x64/"
+      - "C:/Program Files/lib/lib/"
+      - "C:/Program Files/lib/OpenCL/common/lib/x64/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/AMD APP/lib/x86_64/"
+      - "C:/Program Files/lib/x86_64/"
+      - "C:/Program Files/lib/x64/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/OpenCL/common/lib/x64/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/lib/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/lib/x64/"
+      - "C:/Program Files (x86)/lib/lib/"
+      - "C:/Program Files (x86)/lib/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/x64/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/lib/AMD APP/lib/x86_64/"
+      - "C:/Program Files/CMake/lib/lib/x86_64/"
+      - "C:/Program Files/CMake/lib/lib/x64/"
+      - "C:/Program Files/CMake/lib/lib/"
+      - "C:/Program Files/CMake/lib/OpenCL/common/lib/x64/"
+      - "C:/Program Files/CMake/lib/"
+      - "C:/Program Files/CMake/AMD APP/lib/x86_64/"
+      - "C:/Program Files/CMake/lib/x86_64/"
+      - "C:/Program Files/CMake/lib/x64/"
+      - "C:/Program Files/CMake/lib/"
+      - "C:/Program Files/CMake/OpenCL/common/lib/x64/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/lib/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/lib/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/"
+      - "/bin/AMD APP/lib/x86_64/"
+      - "/bin/lib/x86_64/"
+      - "/bin/lib/x64/"
+      - "/bin/lib/"
+      - "/bin/OpenCL/common/lib/x64/"
+      - "/bin/"
+      - "C:/Program Files (x86)/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/x64/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/AMD APP/lib/x86_64/"
+      - "C:/Program Files/lib/x86_64/"
+      - "C:/Program Files/lib/x64/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/OpenCL/common/lib/x64/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/lib/x86_64/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/lib/x64/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/lib/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/"
+      - "C:/Program Files/OpenCL-ICD-Loader/AMD APP/lib/x86_64/"
+      - "C:/Program Files/OpenCL-ICD-Loader/lib/x86_64/"
+      - "C:/Program Files/OpenCL-ICD-Loader/lib/x64/"
+      - "C:/Program Files/OpenCL-ICD-Loader/lib/"
+      - "C:/Program Files/OpenCL-ICD-Loader/OpenCL/common/lib/x64/"
+      - "C:/Program Files/OpenCL-ICD-Loader/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/AMD APP/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/lib/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/OpenCL/common/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/"
+    searched_directories:
+      - "C:/Program Files/PowerShell/7/AMD APP/lib/x86_64/"
+      - "C:/Program Files/PowerShell/7/lib/x86_64/"
+      - "C:/Program Files/PowerShell/7/lib/x64/"
+      - "C:/Program Files/PowerShell/7/lib/"
+      - "C:/Program Files/PowerShell/7/OpenCL/common/lib/x64/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/x64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lib/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/x64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lib/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/AMD APP/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/lib/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/OpenCL/common/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/AMD APP/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/lib/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/OpenCL/common/lib/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lib/x86_64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lib/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lib/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/AMD APP/lib/x86_64/"
+      - "C:/Windows/System32/lib/x86_64/"
+      - "C:/Windows/System32/lib/x64/"
+      - "C:/Windows/System32/lib/"
+      - "C:/Windows/System32/OpenCL/common/lib/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/AMD APP/lib/x86_64/"
+      - "C:/Windows/lib/x86_64/"
+      - "C:/Windows/lib/x64/"
+      - "C:/Windows/lib/"
+      - "C:/Windows/OpenCL/common/lib/x64/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/AMD APP/lib/x86_64/"
+      - "C:/Windows/System32/wbem/lib/x86_64/"
+      - "C:/Windows/System32/wbem/lib/x64/"
+      - "C:/Windows/System32/wbem/lib/"
+      - "C:/Windows/System32/wbem/OpenCL/common/lib/x64/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/AMD APP/lib/x86_64/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lib/x86_64/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lib/x64/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lib/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/OpenCL/common/lib/x64/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/AMD APP/lib/x86_64/"
+      - "C:/Windows/System32/OpenSSH/lib/x86_64/"
+      - "C:/Windows/System32/OpenSSH/lib/x64/"
+      - "C:/Windows/System32/OpenSSH/lib/"
+      - "C:/Windows/System32/OpenSSH/OpenCL/common/lib/x64/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Git/cmd/AMD APP/lib/x86_64/"
+      - "C:/Program Files/Git/cmd/lib/x86_64/"
+      - "C:/Program Files/Git/cmd/lib/x64/"
+      - "C:/Program Files/Git/cmd/lib/"
+      - "C:/Program Files/Git/cmd/OpenCL/common/lib/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/AMD APP/lib/x86_64/"
+      - "C:/Program Files/CMake/bin/lib/x86_64/"
+      - "C:/Program Files/CMake/bin/lib/x64/"
+      - "C:/Program Files/CMake/bin/lib/"
+      - "C:/Program Files/CMake/bin/OpenCL/common/lib/x64/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lib/x86_64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lib/x64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/lib/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/AMD APP/lib/x86_64/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lib/x86_64/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lib/x64/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/lib/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/OpenCL/common/lib/x64/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.4.1/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lib/x86_64/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lib/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lib/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/lib/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/lib/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Python/Python312/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/lib/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lib/x86_64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/lib/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/AMD APP/lib/x86_64/"
+      - "C:/msys64/ucrt64/bin/lib/x86_64/"
+      - "C:/msys64/ucrt64/bin/lib/x64/"
+      - "C:/msys64/ucrt64/bin/lib/"
+      - "C:/msys64/ucrt64/bin/OpenCL/common/lib/x64/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/AMD APP/lib/x86_64/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lib/x86_64/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lib/x64/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/lib/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/OpenCL/common/lib/x64/"
+      - "C:/Users/aiden/.vscode/extensions/ms-python.debugpy-2025.18.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/lib/AMD APP/lib/x86_64/"
+      - "C:/Program Files/lib/lib/x86_64/"
+      - "C:/Program Files/lib/lib/x64/"
+      - "C:/Program Files/lib/lib/"
+      - "C:/Program Files/lib/OpenCL/common/lib/x64/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/AMD APP/lib/x86_64/"
+      - "C:/Program Files/lib/x86_64/"
+      - "C:/Program Files/lib/x64/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/OpenCL/common/lib/x64/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/lib/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/lib/x64/"
+      - "C:/Program Files (x86)/lib/lib/"
+      - "C:/Program Files (x86)/lib/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/x64/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/lib/AMD APP/lib/x86_64/"
+      - "C:/Program Files/CMake/lib/lib/x86_64/"
+      - "C:/Program Files/CMake/lib/lib/x64/"
+      - "C:/Program Files/CMake/lib/lib/"
+      - "C:/Program Files/CMake/lib/OpenCL/common/lib/x64/"
+      - "C:/Program Files/CMake/lib/"
+      - "C:/Program Files/CMake/AMD APP/lib/x86_64/"
+      - "C:/Program Files/CMake/lib/x86_64/"
+      - "C:/Program Files/CMake/lib/x64/"
+      - "C:/Program Files/CMake/lib/"
+      - "C:/Program Files/CMake/OpenCL/common/lib/x64/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/lib/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/lib/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/lib/x86_64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/lib/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/optimized_fractals_dll/bin/"
+      - "/bin/AMD APP/lib/x86_64/"
+      - "/bin/lib/x86_64/"
+      - "/bin/lib/x64/"
+      - "/bin/lib/"
+      - "/bin/OpenCL/common/lib/x64/"
+      - "/bin/"
+      - "C:/Program Files (x86)/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/x86_64/"
+      - "C:/Program Files (x86)/lib/x64/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/AMD APP/lib/x86_64/"
+      - "C:/Program Files/lib/x86_64/"
+      - "C:/Program Files/lib/x64/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/OpenCL/common/lib/x64/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/AMD APP/lib/x86_64/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/lib/x86_64/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/lib/x64/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/lib/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/OpenCL/common/lib/x64/"
+      - "C:/Program Files (x86)/OpenCL-ICD-Loader/"
+      - "C:/Program Files/OpenCL-ICD-Loader/AMD APP/lib/x86_64/"
+      - "C:/Program Files/OpenCL-ICD-Loader/lib/x86_64/"
+      - "C:/Program Files/OpenCL-ICD-Loader/lib/x64/"
+      - "C:/Program Files/OpenCL-ICD-Loader/lib/"
+      - "C:/Program Files/OpenCL-ICD-Loader/OpenCL/common/lib/x64/"
+      - "C:/Program Files/OpenCL-ICD-Loader/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/AMD APP/lib/x86_64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/lib/x86_64/"
+    found: "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/lib/x64/OpenCL.lib"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\PowerShell\\7"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\aiden\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin\\x64"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.1\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx86\\x86\\cl.exe"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.4.1\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\aiden\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\aiden\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "c:\\Users\\aiden\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/optimized_fractals_dll"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/optimized_fractals_dll"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "C:/Program Files (x86)/optimized_fractals_dll/bin"
+        - "C:/Program Files/CMake/bin"
+        - "/bin"
+...

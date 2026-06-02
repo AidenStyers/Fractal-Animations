@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aiden\Fractals\optimized_fractals_dll\build\CMakeFiles\35f9c5c0e10d4e7f60d9273bbef73e2d\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8D7ED743-906E-3C3A-BDCA-3EF557E29F0F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

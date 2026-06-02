@@ -1,0 +1,10 @@
+^C:\USERS\AIDEN\FRACTALS\OPTIMIZED_FRACTALS_DLL\BUILD\CMAKEFILES\35F9C5C0E10D4E7F60D9273BBEF73E2D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/aiden/Fractals/optimized_fractals_dll -BC:/Users/aiden/Fractals/optimized_fractals_dll/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/aiden/Fractals/optimized_fractals_dll/build/optimized_fractals_dll.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
